@@ -22,6 +22,7 @@ vim.pack.add({
 	{ src = "https://github.com/windwp/nvim-autopairs" },
 	{ src = "https://github.com/windwp/nvim-ts-autotag" },
 	{ src = "https://github.com/folke/lazydev.nvim" },
+	{ src = "https://github.com/folke/flash.nvim" },
 })
 
 require("plugins.colorscheme")
@@ -33,3 +34,4 @@ require("plugins.git")
 require("plugins.oil")
 require("plugins.snacks")
 require("plugins.lualine")
+require("plugins.flash")
